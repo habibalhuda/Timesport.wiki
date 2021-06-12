@@ -1,1 +1,1 @@
-[web](https://jolly-goldstine-157ff2.netlify.app/)
+[Link hasil deploy](https://jolly-goldstine-157ff2.netlify.app/)

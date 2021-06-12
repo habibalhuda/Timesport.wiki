@@ -1,6 +1,6 @@
 # Welcome to the Timesport wiki!
 Website menyediakan keperluan team esport untuk game moba dll.
-Untuk melihat progress saya bisa juga di check pada branch main di folder wiki_images
+# Low Fidelity Prototype (sketa aplikasi)
 ## Low Fidelity Prototype navigasi home
 ![img](https://github.com/habibalhuda/Timesport/blob/main/wiki_images/Home.png)
 ## Low Fidelity Prototype navigasi GH
